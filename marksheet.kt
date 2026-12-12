@@ -1,6 +1,10 @@
+import java.util.Scanner
+
 fun main() {
+    val sc = Scanner(System.`in`)
+
     print("Enter your percentage: ")
-    val percentage = readLine()!!.toDouble()
+    val percentage = sc.nextDouble()
 
     when {
         percentage >= 70 && percentage <= 100 ->
@@ -21,4 +25,6 @@ fun main() {
         else ->
             println("Invalid Percentage")
     }
+
+    sc.close()
 }
