@@ -1,9 +1,13 @@
+import java.util.Scanner
+
 fun main() {
+    val sc = Scanner(System.`in`)
+
     print("Enter first number: ")
-    val num1 = readLine()!!.toDouble()
+    val num1 = sc.nextDouble()
 
     print("Enter second number: ")
-    val num2 = readLine()!!.toDouble()
+    val num2 = sc.nextDouble()
 
     println("\nChoose an operator:")
     println("+ : Addition")
@@ -12,7 +16,7 @@ fun main() {
     println("/ : Division")
 
     print("Enter operator: ")
-    val operator = readLine()!!
+    val operator = sc.next()
 
     when (operator) {
         "+" -> println("Addition = ${num1 + num2}")
@@ -31,4 +35,6 @@ fun main() {
 
         else -> println("Invalid Operator")
     }
+
+    sc.close()
 }
