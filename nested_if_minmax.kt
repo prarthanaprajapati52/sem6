@@ -1,12 +1,16 @@
+import java.util.Scanner
+
 fun main() {
+    val sc = Scanner(System.`in`)
+
     print("Enter first number: ")
-    val a = readLine()!!.toInt()
+    val a = sc.nextInt()
 
     print("Enter second number: ")
-    val b = readLine()!!.toInt()
+    val b = sc.nextInt()
 
     print("Enter third number: ")
-    val c = readLine()!!.toInt()
+    val c = sc.nextInt()
 
     // Find Maximum using nested if
     val max = if (a > b) {
@@ -24,4 +28,6 @@ fun main() {
 
     println("Maximum number = $max")
     println("Minimum number = $min")
+
+    sc.close()
 }
