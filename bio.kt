@@ -22,7 +22,7 @@ fun main() {
     print("Enter Education: ")
     val education = readLine()
 
-    print("Enter Address: ")
+    print("Enter Address: ") 
     val address = readLine()
 
     print("Enter Mobile Number: ")
